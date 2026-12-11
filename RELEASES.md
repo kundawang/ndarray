@@ -1,3 +1,15 @@
+Unreleased
+==========
+
+Added
+-----
+- Add `ndarray::rolling::RollingStats`, a streaming rolling-window mean and
+  variance based on the sliding-window Welford algorithm. It processes inputs
+  one element at a time with memory bounded by the window length, supports
+  bounded chunked output (`write_chunk`) and deterministic resume after
+  cancellation or sink failure (`position` / `process`), and reads
+  non-contiguous views in logical order without intermediate copies.
+
 Version 0.17.2 (2026-01-10)
 ===========================
 Version 0.17.2 is mainly a patch fix to bugs related to the new `ArrayRef` implementation.

@@ -1857,6 +1857,9 @@ mod numeric;
 
 pub mod linalg;
 
+// Streaming, chunked rolling-window statistics
+pub mod rolling;
+
 mod impl_ops;
 pub use crate::impl_ops::ScalarOperand;
 
